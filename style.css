@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #5c1736;
+    color: #722648;
+    overflow-x: hidden;
+}
+
+.app-container{
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar{
+    width: 240px;
+    background-color: #7c214a;
+    padding: 24px;
+    position: fixed;
+    height: 100%;
+}
+
+.logo{
+    color: #fbb4d4;
+    margin-bottom: 30px;
+}
+
+.search-input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ffdcec;
+    color: #994d6f;
+    outline: none;
+}
+
+.main-content{
+    flex: 1;
+    margin-left: 240px;
+    padding: 30px;
+    background: linear-gradient(to bottom, #ba6088, #80234d);
+    padding-bottom: 120pxs;
+}
+
+.music-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card-music{
+    background-color: #722648;
+    padding: 16px;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+    cursor: pointer;
+    color: #d1719e;
+}
+
+.card-music:hover{
+    background-color: #a93b6d;
+    color: #5c1736;
+}
+
+.card-music img{
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+card-music h3{
+    font-size: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-music p{
+    color: #fbb4d4;
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+.player-bar{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 90px;
+    background-color: #7c214a;
+    border-top: 1px solid #b03c70;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    color: #fbb4d4;
+}
+
+.now-playing{
+    width: 30%;
+}
+
+.audio-controls{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+audio{
+    width: 100%;
+    filter: invert(35%) hue-rotate(180deg) brightness(1.5);
+}
+
+@media(max-width: 760px){
+    .sidebar{
+        display: none;
+    }
+    
+    .main-content{
+        margin-left: 0;
+    }
+}
